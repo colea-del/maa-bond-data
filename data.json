@@ -1,54 +1,54 @@
 {
   "bonds": {
     "59523UAN7": {
-      "price": 99.527,
-      "trade_date": "2026-11-30",
-      "ytm": 4.56
+      "price": 99.32,
+      "trade_date": "2026-12-01",
+      "ytm": 5.0
     },
     "59523UAP2": {
-      "price": 98.456,
-      "trade_date": "2026-11-30",
-      "ytm": 5.25
+      "price": 98.283,
+      "trade_date": "2026-12-01",
+      "ytm": 5.37
     },
     "59523UAQ0": {
-      "price": 96.986,
-      "trade_date": "2026-11-30",
-      "ytm": 5.36
+      "price": 96.741,
+      "trade_date": "2026-12-01",
+      "ytm": 5.48
     },
     "59523UAR8": {
-      "price": 92.02,
-      "trade_date": "2026-11-30",
-      "ytm": 5.43
+      "price": 91.653,
+      "trade_date": "2026-12-01",
+      "ytm": 5.56
     },
     "59523UAS6": {
-      "price": 86.109,
-      "trade_date": "2026-11-30",
-      "ytm": 5.43
+      "price": 85.567,
+      "trade_date": "2026-12-01",
+      "ytm": 5.6
     },
     "59523UAU1": {
-      "price": 57.987,
-      "trade_date": "2026-11-23",
-      "ytm": 6.21
+      "price": 0.0,
+      "trade_date": "2026-12-01",
+      "ytm": null
     },
     "59523UAV9": {
-      "price": 95.835,
-      "trade_date": "2026-11-30",
-      "ytm": 5.7
+      "price": 0.0,
+      "trade_date": "2026-12-01",
+      "ytm": null
     },
     "59523UAW7": {
-      "price": 99.27,
-      "trade_date": "2026-11-30",
-      "ytm": 5.46
+      "price": 98.76292,
+      "trade_date": "2026-12-01",
+      "ytm": 5.57
     },
     "59523UAX5": {
-      "price": 94.89725,
-      "trade_date": "2026-11-30",
-      "ytm": 5.73
+      "price": 0.0,
+      "trade_date": "2026-12-01",
+      "ytm": null
     },
     "59523UAY3": {
-      "price": 94.601,
-      "trade_date": "2026-11-30",
-      "ytm": 5.7
+      "price": 94.3449,
+      "trade_date": "2026-12-01",
+      "ytm": 5.75
     }
   },
   "curve": {
@@ -72,5 +72,5 @@
     "UST source failed: HTTPError: HTTP Error 404: Not Found",
     "UST source failed: HTTPError: HTTP Error 404: Not Found"
   ],
-  "generated_at": "2026-12-02T09:22:04+00:00"
+  "generated_at": "2026-12-02T17:45:03+00:00"
 }
