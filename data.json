@@ -1,29 +1,29 @@
 {
   "bonds": {
     "59523UAN7": {
-      "price": 0.0,
-      "trade_date": "2026-11-27",
-      "ytm": null
+      "price": 99.527,
+      "trade_date": "2026-11-30",
+      "ytm": 4.56
     },
     "59523UAP2": {
-      "price": 98.5513,
-      "trade_date": "2026-11-27",
-      "ytm": 5.18
+      "price": 98.456,
+      "trade_date": "2026-11-30",
+      "ytm": 5.25
     },
     "59523UAQ0": {
-      "price": 97.068,
-      "trade_date": "2026-11-27",
-      "ytm": 5.32
+      "price": 96.986,
+      "trade_date": "2026-11-30",
+      "ytm": 5.36
     },
     "59523UAR8": {
-      "price": 92.069,
-      "trade_date": "2026-11-27",
-      "ytm": 5.41
+      "price": 92.02,
+      "trade_date": "2026-11-30",
+      "ytm": 5.43
     },
     "59523UAS6": {
-      "price": 86.149,
-      "trade_date": "2026-11-27",
-      "ytm": 5.42
+      "price": 86.109,
+      "trade_date": "2026-11-30",
+      "ytm": 5.43
     },
     "59523UAU1": {
       "price": 57.987,
@@ -31,34 +31,31 @@
       "ytm": 6.21
     },
     "59523UAV9": {
-      "price": 95.9478,
-      "trade_date": "2026-11-27",
-      "ytm": 5.68
+      "price": 95.835,
+      "trade_date": "2026-11-30",
+      "ytm": 5.7
     },
     "59523UAW7": {
-      "price": 99.757,
-      "trade_date": "2026-11-25",
-      "ytm": 5.35
+      "price": 99.27,
+      "trade_date": "2026-11-30",
+      "ytm": 5.46
     },
     "59523UAX5": {
-      "price": 95.714,
-      "trade_date": "2026-11-25",
-      "ytm": 5.6
+      "price": 94.89725,
+      "trade_date": "2026-11-30",
+      "ytm": 5.73
     },
     "59523UAY3": {
-      "price": 94.986,
-      "trade_date": "2026-11-27",
-      "ytm": 5.62
+      "price": 94.601,
+      "trade_date": "2026-11-30",
+      "ytm": 5.7
     }
   },
   "curve": {
     "date": "2026-11-30",
     "points": {
       "0.083": 4.28,
-      "0.125": 4.29,
-      "0.167": 4.31,
       "0.25": 4.32,
-      "0.333": 4.4,
       "0.5": 4.5,
       "1": 4.64,
       "10": 4.93,
@@ -69,8 +66,11 @@
       "5": 4.76,
       "7": 4.83
     },
-    "source": "U.S. Treasury par yield curve"
+    "source": "FRED (Treasury constant maturity)"
   },
-  "errors": [],
-  "generated_at": "2026-12-01T11:07:24+00:00"
+  "errors": [
+    "UST source failed: HTTPError: HTTP Error 404: Not Found",
+    "UST source failed: HTTPError: HTTP Error 404: Not Found"
+  ],
+  "generated_at": "2026-12-02T09:22:04+00:00"
 }
