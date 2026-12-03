@@ -1,70 +1,70 @@
 {
   "bonds": {
     "59523UAN7": {
-      "price": 99.32,
-      "trade_date": "2026-12-01",
-      "ytm": 5.0
+      "price": 99.344,
+      "trade_date": "2026-12-02",
+      "ytm": 4.95
     },
     "59523UAP2": {
-      "price": 98.283,
-      "trade_date": "2026-12-01",
-      "ytm": 5.37
+      "price": 98.274,
+      "trade_date": "2026-12-02",
+      "ytm": 5.38
     },
     "59523UAQ0": {
-      "price": 96.741,
-      "trade_date": "2026-12-01",
+      "price": 96.749,
+      "trade_date": "2026-12-02",
       "ytm": 5.48
     },
     "59523UAR8": {
-      "price": 91.653,
-      "trade_date": "2026-12-01",
-      "ytm": 5.56
+      "price": 91.873,
+      "trade_date": "2026-12-02",
+      "ytm": 5.48
     },
     "59523UAS6": {
-      "price": 85.567,
-      "trade_date": "2026-12-01",
-      "ytm": 5.6
+      "price": 85.596,
+      "trade_date": "2026-12-02",
+      "ytm": 5.59
     },
     "59523UAU1": {
       "price": 0.0,
-      "trade_date": "2026-12-01",
+      "trade_date": "2026-12-02",
       "ytm": null
     },
     "59523UAV9": {
-      "price": 0.0,
-      "trade_date": "2026-12-01",
-      "ytm": null
+      "price": 95.071,
+      "trade_date": "2026-12-02",
+      "ytm": 5.83
     },
     "59523UAW7": {
-      "price": 98.76292,
-      "trade_date": "2026-12-01",
+      "price": 98.783,
+      "trade_date": "2026-12-02",
       "ytm": 5.57
     },
     "59523UAX5": {
       "price": 0.0,
-      "trade_date": "2026-12-01",
+      "trade_date": "2026-12-02",
       "ytm": null
     },
     "59523UAY3": {
-      "price": 94.3449,
-      "trade_date": "2026-12-01",
-      "ytm": 5.75
+      "price": 94.168,
+      "trade_date": "2026-12-02",
+      "ytm": 5.79
     }
   },
   "curve": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "points": {
-      "0.083": 4.28,
+      "0.083": 4.3,
       "0.25": 4.32,
-      "0.5": 4.5,
-      "1": 4.64,
-      "10": 4.93,
-      "2": 4.74,
-      "20": 5.35,
-      "3": 4.74,
-      "30": 5.31,
-      "5": 4.76,
-      "7": 4.83
+      "0.5": 4.52,
+      "1": 4.69,
+      "10": 5.06,
+      "2": 4.84,
+      "20": 5.46,
+      "3": 4.85,
+      "30": 5.41,
+      "5": 4.89,
+      "7": 4.96
     },
     "source": "FRED (Treasury constant maturity)"
   },
@@ -72,5 +72,5 @@
     "UST source failed: HTTPError: HTTP Error 404: Not Found",
     "UST source failed: HTTPError: HTTP Error 404: Not Found"
   ],
-  "generated_at": "2026-12-02T17:45:03+00:00"
+  "generated_at": "2026-12-03T13:44:31+00:00"
 }
