@@ -1,9 +1,9 @@
 {
   "bonds": {
     "59523UAN7": {
-      "price": 99.413,
-      "trade_date": "2026-12-24",
-      "ytm": 4.99
+      "price": 99.346,
+      "trade_date": "2026-12-28",
+      "ytm": 5.16
     },
     "59523UAP2": {
       "price": 98.449,
@@ -11,44 +11,44 @@
       "ytm": 5.3
     },
     "59523UAQ0": {
-      "price": 96.892,
-      "trade_date": "2026-12-24",
-      "ytm": 5.45
+      "price": 96.86,
+      "trade_date": "2026-12-28",
+      "ytm": 5.47
     },
     "59523UAR8": {
-      "price": 91.936,
-      "trade_date": "2026-12-24",
-      "ytm": 5.52
+      "price": 92.00643,
+      "trade_date": "2026-12-28",
+      "ytm": 5.49
     },
     "59523UAS6": {
-      "price": 0.0,
-      "trade_date": "2026-12-23",
-      "ytm": null
+      "price": 85.874,
+      "trade_date": "2026-12-28",
+      "ytm": 5.57
     },
     "59523UAU1": {
-      "price": 57.85281,
-      "trade_date": "2026-12-21",
-      "ytm": 6.24
+      "price": 57.6827,
+      "trade_date": "2026-12-28",
+      "ytm": 6.26
     },
     "59523UAV9": {
-      "price": 95.335,
-      "trade_date": "2026-12-24",
+      "price": 95.382,
+      "trade_date": "2026-12-28",
       "ytm": 5.79
     },
     "59523UAW7": {
-      "price": 99.096,
-      "trade_date": "2026-12-24",
-      "ytm": 5.5
+      "price": 99.051,
+      "trade_date": "2026-12-28",
+      "ytm": 5.51
     },
     "59523UAX5": {
-      "price": 95.17103,
-      "trade_date": "2026-12-14",
-      "ytm": 5.69
+      "price": 94.796,
+      "trade_date": "2026-12-28",
+      "ytm": 5.75
     },
     "59523UAY3": {
-      "price": 94.499,
-      "trade_date": "2026-12-24",
-      "ytm": 5.73
+      "price": 94.452,
+      "trade_date": "2026-12-28",
+      "ytm": 5.74
     }
   },
   "curve": {
@@ -72,5 +72,5 @@
     "source": "U.S. Treasury par yield curve"
   },
   "errors": [],
-  "generated_at": "2026-12-29T04:21:58+00:00"
+  "generated_at": "2026-12-29T19:02:35+00:00"
 }
